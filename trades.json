@@ -1,9 +1,4 @@
 {
-  "2026-11-07": [
-    "Bought 50HL @ $42 from Pacificorp",
-    "Bought 1,175mwh Fri (60,65,65,75,95,95,65,50,70,25,45,40,30,15,20,40,35,20,25,35,20,35,80,70) @ $55 from UMPA",
-    "Bought 1,095mwh Sat (80,80,80,80,90,85,0,0,0,0,20,15,10,5,0,35,70,65,60,45,25,50,105,95) @ $55 from UMPA"
-  ],
   "2026-11-08": [
     "Bought 405mwh Sun H8-15 (30,50,30,55,50,65,65,60) @ $32 from Pacificorp",
     "Bought 775mwh Mon H8-15 (90,100,85,100,100,100,100,100) @ $32 from Pacificorp",
@@ -79,5 +74,10 @@
   ],
   "2026-12-03": [
     "No purchases or sales"
+  ],
+  "2026-12-08": [
+    "Bought a 45 MW LL from TEA @46",
+    "Bought 120 MWH Shape from UMPA @50",
+    "Bought 40 MWH Shappe from PAC @45"
   ]
 }
