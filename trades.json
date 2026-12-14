@@ -1,23 +1,4 @@
 {
-  "2026-11-09": [
-    "Bought 405mwh Sun H8-15 (30,50,30,55,50,65,65,60) @ $32 from Pacificorp",
-    "Bought 775mwh Mon H8-15 (90,100,85,100,100,100,100,100) @ $32 from Pacificorp",
-    "Bought 1,010mwh Sun (55,55,55,55,60,60,40,0,0,0,0,0,0,0,0,75,70,60,65,60,55,95,75,75) @ $55 from UMPA",
-    "Bought 1,140mwh Mon (65,65,65,75,95,75,90,0,35,0,0,0,10,5,5,115,110,90,95,90,80,90,85,70) @ $55 from UMPA"
-  ],
-  "2026-11-10": [
-    "Bought 555mwh H2-14 (40,50,40,50,85,70,90,70,45,0,0,0,15) @ $43 from Pacificorp"
-  ],
-  "2026-11-11": [
-    "Bought 200mwh Tues only HE6-10,17,22,23 (35,25,50,25,35,10,10,10) @ $34 from Pacificorp"
-  ],
-  "2026-11-12": [
-    "Bought 200mwh Tues only HE6-10,17,22,23 (35,25,50,25,35,10,10,10) @ $34 from Pacificorp"
-  ],
-  "2026-11-13": [
-    "Bought 179mwh Fri HE6-10,17,22 (22,17,32,27,57,12,12) @ $45 from UMPA",
-    "Bought 705mwh Sat HE9-1 (15,45,25,35,55,55,55,40,50,30,30,45,50,55,50,45,25) @ $45 from UMPA"
-  ],
   "2026-11-14": [
     "Bought 179mwh Fri HE6-10,17,22 (22,17,32,27,57,12,12) @ $45 from UMPA",
     "Bought 705mwh Sat HE9-1 (15,45,25,35,55,55,55,40,50,30,30,45,50,55,50,45,25) @ $45 from UMPA"
@@ -76,5 +57,20 @@
   ],
   "2026-12-09": [
     "Bought 30 MWH Shape from PAC @47"
+  ],
+  "2026-12-11": [
+    "Bought 20 MW HE12-24 PPT from TEA @40"
+  ],
+  "2026-12-12": [
+    "Bought 20 MW HE12-24 PPT from TEA @40"
+  ],
+  "2026-12-13": [
+    "Bought a 415 MWH Shape Sun, and 380 MWH Shape Mon @35 from PAC"
+  ],
+  "2026-12-14": [
+    "Bought a 415 MWH Shape Sun, and 380 MWH Shape Mon @35 from PAC"
+  ],
+  "2026-12-15": [
+    "Bought from PAC a 195 MWH shape @49 (HE16-22)"
   ]
 }
