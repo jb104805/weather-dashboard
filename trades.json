@@ -1,22 +1,4 @@
 {
-  "2026-11-18": [
-    "Bought 520 MWH evening shape from UMPA @ 55 (HE16-24 PPT)",
-    "Bought 280 MWH @ 42 (HE3-8 PPT) and 460 MWH @ 35 (HE9-15 PPT)"
-  ],
-  "2026-11-19": [
-    "Bought 230 MWH Shape @55 from Altop (HE5,9,11,12,13,14,15,17,23,24)",
-    "Bought 55 LL @ 50 and 70 HL @41 from TEA"
-  ],
-  "2026-11-20": [
-    "Bought 430MWH Shape @39 from Pacificorp HE8-15 PPT (60,100,40,45,40,50,50,45)",
-    "Bought 115MWH Shape @45 from UMPA HE4-17 PPT (5,20,10,35,0,0,0,0,0,0,0,0,35,10)",
-    "Bought 55 HL @31 and 60 LL @50 from TEA"
-  ],
-  "2026-11-21": [
-    "Bought 430MWH Shape @39 from Pacificorp HE8-15 PPT (60,100,40,45,40,50,50,45)",
-    "Bought 115MWH Shape @45 from UMPA HE4-17 PPT (5,20,10,35,0,0,0,0,0,0,0,0,35,10)",
-    "Bought 55 HL @31 and 60 LL @50 from TEA"
-  ],
   "2026-11-22": [
     "Bought 605 MWH Shape from Altop @65",
     "Bought 110 HL @42 and 70 LL @43 from TEA"
@@ -70,5 +52,21 @@
   ],
   "2026-12-17": [
     "Bought from UMPA a 160 MWH shape for $53"
+  ],
+  "2026-12-20": [
+    "Bought 280 MWH shape from DGT 12/21 only HE15-24 @42"
+  ],
+  "2026-12-21": [
+    "Bought 280 MWH shape from DGT 12/21 only HE15-24 @42"
+  ],
+  "2026-12-22": [
+    "Bought a 400 MWH Shape (12/22) from UMPA @50",
+    "Bought 1395 MWH Shape (12/23) from UMPA @50",
+    "Bought a 290 MWH Shape from PAC HE9-15 @40 12/23 only"
+  ],
+  "2026-12-23": [
+    "Bought a 400 MWH Shape (12/22) from UMPA @50",
+    "Bought 1395 MWH Shape (12/23) from UMPA @50",
+    "Bought a 290 MWH Shape from PAC HE9-15 @40 12/23 only"
   ]
 }
